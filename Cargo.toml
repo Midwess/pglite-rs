@@ -14,7 +14,7 @@ members = [
 [workspace.package]
 version = "0.2.7"
 edition = "2021"
-rust-version = "1.85"
+rust-version = "1.87"
 license = "MIT"
 repository = "https://github.com/Midwess/pglite-rs"
 readme = "README.md"

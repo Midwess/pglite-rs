@@ -16,7 +16,7 @@ categories = ["external-ffi-bindings", "database"]
 name = "pglite_sys"
 
 [build-dependencies]
-ruzstd = "0.8"
+ruzstd = "0.9.1"
 
 [dependencies]
 libc = "0.2"
