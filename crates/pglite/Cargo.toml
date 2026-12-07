@@ -15,7 +15,7 @@ categories = ["database", "database-implementations"]
 name = "pglite"
 
 [build-dependencies]
-ruzstd = "0.8"
+ruzstd = "0.9.1"
 
 [dependencies]
 pglite-rs-sys = { path = "../pglite-sys", version = "0.2.7" }
